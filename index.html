@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VisDay — Coming Soon</title>
+  <meta name="description" content="VisDay — website coming soon.">
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --fg: #f2f4f8;
+      --muted: #9aa3b2;
+      --c1: #4f8cff;
+      --c2: #a855f7;
+      --c3: #22c55e;
+      --c4: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    main {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 2rem;
+    }
+    .bars {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 8px;
+      height: 64px;
+      margin-bottom: 2rem;
+    }
+    .bars span {
+      width: 14px;
+      border-radius: 3px;
+      animation: grow 2.4s ease-in-out infinite;
+    }
+    .bars span:nth-child(1) { background: var(--c1); height: 40%; animation-delay: 0s; }
+    .bars span:nth-child(2) { background: var(--c2); height: 75%; animation-delay: .2s; }
+    .bars span:nth-child(3) { background: var(--c3); height: 55%; animation-delay: .4s; }
+    .bars span:nth-child(4) { background: var(--c4); height: 90%; animation-delay: .6s; }
+    .bars span:nth-child(5) { background: var(--c1); height: 65%; animation-delay: .8s; }
+    @keyframes grow {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(.45); }
+    }
+    .bars span { transform-origin: bottom; }
+    h1 {
+      font-size: clamp(3rem, 10vw, 6rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      background: linear-gradient(90deg, var(--c1), var(--c2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    p {
+      margin-top: 1rem;
+      font-size: clamp(1rem, 2.5vw, 1.35rem);
+      color: var(--muted);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bars span { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="bars" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <h1>VisDay</h1>
+    <p>Coming soon</p>
+  </main>
+</body>
+</html>
