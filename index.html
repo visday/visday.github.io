@@ -28,14 +28,6 @@
     .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
 
     header { padding: 88px 0 56px; border-bottom: 1px solid var(--line); }
-    .eyebrow {
-      margin: 0 0 12px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
     h1 {
       margin: 0;
       font-size: clamp(2.4rem, 7vw, 3.6rem);
@@ -54,12 +46,11 @@
 
     section { padding: 56px 0; border-bottom: 1px solid var(--line); }
     h2 {
-      margin: 0 0 24px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
+      margin: 0 0 20px;
+      font-size: 1.5rem;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: -0.01em;
     }
     p { margin: 0 0 1em; }
     p:last-child { margin-bottom: 0; }
@@ -75,7 +66,6 @@
     .schedule li:last-child { border-bottom: 1px solid var(--line); }
     .time { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
     .title { font-weight: 600; }
-    .detail { color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
     .break .title { font-weight: 400; color: var(--muted); }
 
     .notice {
@@ -83,6 +73,8 @@
       border-left: 3px solid var(--accent);
       padding: 18px 20px;
     }
+
+    .people { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
 
     footer { padding: 32px 0 56px; color: var(--muted); font-size: 0.9rem; }
 
@@ -95,7 +87,6 @@
 <body>
   <header>
     <div class="wrap">
-      <p class="eyebrow">Vancouver Visualization Day</p>
       <h1>Vancouver VIS Day 2027</h1>
       <ul class="facts">
         <li><span>When</span> Saturday, January 30, 2027</li>
@@ -111,6 +102,7 @@
       <a href="#posters">Posters</a>
       <a href="#registration">Registration</a>
       <a href="#venue">Venue</a>
+      <a href="#organizers">Organizers</a>
     </div>
   </nav>
 
@@ -134,28 +126,24 @@
             <div class="time">9:30</div>
             <div>
               <div class="title">Keynote</div>
-              <div class="detail">Speaker to be announced</div>
             </div>
           </li>
           <li>
             <div class="time">10:00</div>
             <div>
               <div class="title">Panel 1: Unexplored Frontiers in Visualization</div>
-              <div class="detail">Moderator: Samuel Huron · Panelists to be announced</div>
             </div>
           </li>
           <li>
             <div class="time">11:30–13:00</div>
             <div>
               <div class="title">Posters &amp; lunch</div>
-              <div class="detail">Open poster session. Lunch provided.</div>
             </div>
           </li>
           <li>
             <div class="time">13:00–14:30</div>
             <div>
               <div class="title">Lightning talks</div>
-              <div class="detail">Nine invited talks, including post-VIS papers. About 6 minutes each, in 10-minute slots.</div>
             </div>
           </li>
           <li class="break">
@@ -166,7 +154,6 @@
             <div class="time">15:00</div>
             <div>
               <div class="title">Panel 2: Climate Change and Visualization</div>
-              <div class="detail">Moderator: Sheelagh Carpendale · Panelists to be announced</div>
             </div>
           </li>
           <li>
@@ -180,7 +167,7 @@
     <section id="posters">
       <div class="wrap">
         <h2>Posters</h2>
-        <p>The poster session is an open call: anyone who would like to present a poster is welcome. Posters will be up from 11:30 to 13:00, alongside lunch. Details on how to sign up will be shared with registration.</p>
+        <p class="notice">Information to be added.</p>
       </div>
     </section>
 
@@ -198,6 +185,18 @@
         Simon Fraser University, Burnaby campus<br>
         8888 University Drive, Burnaby, BC</p>
         <p><a href="https://www.google.com/maps/search/?api=1&amp;query=TASC+1+Simon+Fraser+University+Burnaby">Open in Google Maps</a></p>
+      </div>
+    </section>
+
+    <section id="organizers">
+      <div class="wrap">
+        <h2>Organizers</h2>
+        <ul class="people">
+          <li>Sheelagh Carpendale</li>
+          <li>Samuel Huron</li>
+          <li>Alireza Karduni</li>
+          <li>Wolfgang Stuerzlinger</li>
+        </ul>
       </div>
     </section>
   </main>
